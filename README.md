@@ -9,7 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/MSc-Data%20Science-7c3aed?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117"/>
   <img src="https://img.shields.io/badge/Location-London-58a6ff?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
-  <img src="https://komarev.com/ghpvc/?username=jprasad888&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 ---
@@ -28,6 +27,7 @@
 - Working on **drone road-damage detection** with **RT-DETR-L** on the UAV-PDD2023 dataset
 - Learning deep learning, computer vision and data visualisation
 - Interested in turning data into clear, useful insights
+- **Open to** graduate roles and internships in Data Science, Machine Learning and Computer Vision
 
 ---
 
@@ -56,22 +56,5 @@
 | [**Data-Visualisation**](https://github.com/jprasad888/Data-Visualisation) | Data visualisation work on European airport passenger traffic | Python |
 | [**Machine-Learning-Assignments-2**](https://github.com/jprasad888/Machine-Learning-Assignments-2) | Machine learning assignments | Jupyter, scikit-learn |
 | [**Data-Analytics-Assignment-2**](https://github.com/jprasad888/Data-Analytics-Assignment-2) | Data analytics assignment | Jupyter, pandas |
-
----
-
-### GitHub Analytics
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jprasad888&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jprasad888&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jprasad888&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jprasad888&theme=tokyonight&hide_border=true" />
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,60:1f1c4d,100:0d1117&height=120&section=footer" width="100%"/>
