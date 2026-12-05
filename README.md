@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f1c4d,100:7c3aed&height=230&section=header&text=Jyothi%20Prasad&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f1c4d,100:7c3aed&height=230&section=header&text=Jyothi%20Prasad%20Ramani&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descSize=18&descAlignY=60" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/jprasad888">
