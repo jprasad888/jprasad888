@@ -1,14 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f1c4d,100:7c3aed&height=230&section=header&text=Jyothi%20Prasad%20Ramani&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,45:0d47a1,100:1e88e5&height=230&section=header&text=Jyothi%20Prasad%20Ramani&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descSize=18&descAlignY=60" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/jprasad888">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Data+Science+%7C+Machine+Learning+%7C+Computer+Vision;Deep+Learning+for+Drone-Based+Road+Inspection;MSc+Data+Science+%E2%80%94+University+of+Roehampton" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Data+Science+%7C+Machine+Learning+%7C+Computer+Vision;Deep+Learning+for+Drone-Based+Road+Inspection;MSc+Data+Science+%E2%80%94+University+of+Roehampton" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MSc-Data%20Science-7c3aed?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/Location-London-58a6ff?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/MSc-Data%20Science-1f6feb?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Location-London-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
 </p>
 
 ---
@@ -16,7 +16,7 @@
 ### Contribution Activity
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution chart" width="100%" />
+  <img src="./profile-3d-contrib/profile-blue.svg" alt="3D contribution chart" width="100%" />
 </p>
 
 ---
@@ -65,4 +65,4 @@
   <a href="https://www.linkedin.com/in/jyothi-prasad-r-a11905214/"><img src="https://img.shields.io/badge/LinkedIn-Jyothi%20Prasad%20Ramani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,60:1f1c4d,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e88e5,55:0d47a1,100:0a1628&height=120&section=footer" width="100%"/>
