@@ -62,7 +62,7 @@
 ### Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/jyothiprasad-r-a11905214/"><img src="https://img.shields.io/badge/LinkedIn-Jyothi%20Prasad%20Ramani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/jyothi-prasad-r-a11905214/"><img src="https://img.shields.io/badge/LinkedIn-Jyothi%20Prasad%20Ramani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,60:1f1c4d,100:0d1117&height=120&section=footer" width="100%"/>
