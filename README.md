@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/jprasad888">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=650&height=45&lines=%F0%9F%93%8A+Data+Scientist+in+the+making;%F0%9F%A4%96+Machine+Learning+%26+Deep+Learning;%F0%9F%9A%81+Drone+Road-Damage+Detection+(RT-DETR);%F0%9F%9A%80+Always+learning+something+new" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=650&height=45&lines=Data+Science+%7C+Machine+Learning+%7C+Computer+Vision;Deep+Learning+for+Drone-Based+Road+Inspection;MSc+Data+Science+%E2%80%94+University+of+Roehampton" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,16 +14,24 @@
 
 ---
 
-### 👋 About me
+### Contribution Activity
 
-- 🎓 MSc **Data Science** student at the **University of Roehampton**, London
-- 🔭 Working on **drone road-damage detection** with **RT-DETR-L** on the UAV-PDD2023 dataset
-- 🌱 Learning deep learning, computer vision and data visualisation
-- 📊 Interested in turning data into clear, useful insights
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution chart" width="100%" />
+</p>
 
 ---
 
-### 🛠️ Tools & technologies
+### About Me
+
+- MSc **Data Science** student at the **University of Roehampton**, London
+- Working on **drone road-damage detection** with **RT-DETR-L** on the UAV-PDD2023 dataset
+- Learning deep learning, computer vision and data visualisation
+- Interested in turning data into clear, useful insights
+
+---
+
+### Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -39,7 +47,7 @@
 
 ---
 
-### 🚀 Featured projects
+### Featured Projects
 
 | Project | What it is | Tech |
 |---|---|---|
@@ -51,7 +59,7 @@
 
 ---
 
-### 📈 GitHub stats
+### GitHub Analytics
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jprasad888&theme=tokyonight" />
