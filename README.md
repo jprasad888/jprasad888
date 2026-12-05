@@ -1,11 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Jyothi%20Prasad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f1c4d,100:7c3aed&height=230&section=header&text=Jyothi%20Prasad&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=MSc%20Data%20Science%20%E2%80%A2%20University%20of%20Roehampton&descSize=18&descAlignY=60" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9FD9&center=true&vCenter=true&width=600&lines=Data+Science+%7C+Machine+Learning+%7C+Computer+Vision;Building+drone-based+road+damage+detection;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://github.com/jprasad888">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=650&height=45&lines=%F0%9F%93%8A+Data+Scientist+in+the+making;%F0%9F%A4%96+Machine+Learning+%26+Deep+Learning;%F0%9F%9A%81+Drone+Road-Damage+Detection+(RT-DETR);%F0%9F%9A%80+Always+learning+something+new" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jprasad888&color=2c9fd9&style=flat-square&label=Profile+views" alt="profile views"/>
+  <img src="https://img.shields.io/badge/MSc-Data%20Science-7c3aed?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Location-London-58a6ff?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
+  <img src="https://komarev.com/ghpvc/?username=jprasad888&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 ---
@@ -62,4 +66,4 @@
   <img src="https://streak-stats.demolab.com?user=jprasad888&theme=tokyonight&hide_border=true" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,60:1f1c4d,100:0d1117&height=120&section=footer" width="100%"/>
