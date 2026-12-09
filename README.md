@@ -15,13 +15,13 @@
 
 ### At a glance
 
-| | |
-|---|---|
-| **Looking for** | Graduate roles and internships in Data Science, Machine Learning and Computer Vision |
-| **Education** | MSc Data Science, University of Roehampton, London |
-| **Strongest project** | Drone road-damage detection with a transformer model (RT-DETR-L) and a Flask web app |
-| **Core skills** | Python · PyTorch · scikit-learn · TensorFlow/Keras · pandas · data visualisation · MATLAB |
-| **Location** | London, UK |
+<table>
+<tr><td width="180"><b>Looking for</b></td><td>Graduate roles and internships in Data Science, Machine Learning and Computer Vision</td></tr>
+<tr><td width="180"><b>Education</b></td><td>MSc Data Science, University of Roehampton, London</td></tr>
+<tr><td width="180"><b>Strongest project</b></td><td>Drone road-damage detection with a transformer model (RT-DETR-L) and a Flask web app</td></tr>
+<tr><td width="180"><b>Core skills</b></td><td>Python · PyTorch · scikit-learn · TensorFlow/Keras · pandas · data visualisation · MATLAB</td></tr>
+<tr><td width="180"><b>Location</b></td><td>London, UK</td></tr>
+</table>
 
 ---
 
