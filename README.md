@@ -47,16 +47,24 @@
 
 ---
 
-### Featured Projects
+### Featured Project
 
 | Project | What it is | Tech |
 |---|---|---|
 | [**uav-road-damage-app**](https://github.com/jprasad888/uav-road-damage-app) | Drone road-damage detection with a Flask web app, notebooks and tests | RT-DETR-L, PyTorch, Flask |
-| [**Applications-of-DS**](https://github.com/jprasad888/Applications-of-DS) | Applications of Data Science coursework and image-processing labs | MATLAB |
-| [**Data-Visualisation**](https://github.com/jprasad888/Data-Visualisation) | Data visualisation work on European airport passenger traffic | Python |
-| [**Machine-Learning-Coursework**](https://github.com/jprasad888/Machine-Learning-Coursework) | Three ML assignments: regression models and CNN image classification (STL-10) | scikit-learn, TensorFlow / Keras |
-| [**Data-Analytics-Coursework**](https://github.com/jprasad888/Data-Analytics-Coursework) | Two Data Analytics assignments: project blueprint and ML models predicting student exam scores | pandas, scikit-learn, Seaborn |
-| [**Mathematics-For-DS-Coursework**](https://github.com/jprasad888/Mathematics-For-DS-Coursework) | Probability distributions and hypothesis testing on TB and gender pay gap data | SciPy, SymPy, pandas |
+
+---
+
+### MSc Data Science Coursework
+
+| Term | Module | What it covers | Tech |
+|---|---|---|---|
+| Term 1 | [**Data Analytics**](https://github.com/jprasad888/Data-Analytics-Coursework) | Analytics project blueprint; ML models predicting student exam scores | pandas, scikit-learn, Seaborn |
+| Term 1 | [**Mathematics for Data Science**](https://github.com/jprasad888/Mathematics-For-DS-Coursework) | Probability distributions and hypothesis testing on TB and gender pay gap data | SciPy, SymPy, pandas |
+| Term 1 | [**Machine Learning**](https://github.com/jprasad888/Machine-Learning-Coursework) | Regression models and CNN image classification (STL-10) | scikit-learn, TensorFlow / Keras |
+| Term 2 | [**Applications of Data Science**](https://github.com/jprasad888/Applications-of-DS-Coursework) | MATLAB coursework and weekly image-processing labs | MATLAB |
+| Term 2 | [**Data Visualisation**](https://github.com/jprasad888/Data-Visualisation-Coursework) | European airport passenger traffic | Python |
+| Term 2 | [**Deep Learning Applications**](https://github.com/jprasad888/Deep-Learning-Applications) | Drone road-damage detection with RT-DETR-L | PyTorch, Flask |
 
 ---
 
