@@ -55,7 +55,8 @@
 | [**Applications-of-DS**](https://github.com/jprasad888/Applications-of-DS) | Applications of Data Science coursework and image-processing labs | MATLAB |
 | [**Data-Visualisation**](https://github.com/jprasad888/Data-Visualisation) | Data visualisation work on European airport passenger traffic | Python |
 | [**Machine-Learning-Coursework**](https://github.com/jprasad888/Machine-Learning-Coursework) | Three ML assignments: regression models and CNN image classification (STL-10) | scikit-learn, TensorFlow / Keras |
-| [**Data-Analytics-Assignment-2**](https://github.com/jprasad888/Data-Analytics-Assignment-2) | Data analytics assignment | Jupyter, pandas |
+| [**Data-Analytics-Coursework**](https://github.com/jprasad888/Data-Analytics-Coursework) | Two Data Analytics assignments: project blueprint and ML models predicting student exam scores | pandas, scikit-learn, Seaborn |
+| [**Mathematics-For-DS-Coursework**](https://github.com/jprasad888/Mathematics-For-DS-Coursework) | Probability distributions and hypothesis testing on TB and gender pay gap data | SciPy, SymPy, pandas |
 
 ---
 
