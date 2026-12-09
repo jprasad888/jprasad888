@@ -54,7 +54,7 @@
 | [**uav-road-damage-app**](https://github.com/jprasad888/uav-road-damage-app) | Drone road-damage detection with a Flask web app, notebooks and tests | RT-DETR-L, PyTorch, Flask |
 | [**Applications-of-DS**](https://github.com/jprasad888/Applications-of-DS) | Applications of Data Science coursework and image-processing labs | MATLAB |
 | [**Data-Visualisation**](https://github.com/jprasad888/Data-Visualisation) | Data visualisation work on European airport passenger traffic | Python |
-| [**Machine-Learning-Assignments-2**](https://github.com/jprasad888/Machine-Learning-Assignments-2) | Machine learning assignments | Jupyter, scikit-learn |
+| [**Machine-Learning-Coursework**](https://github.com/jprasad888/Machine-Learning-Coursework) | Three ML assignments: regression models and CNN image classification (STL-10) | scikit-learn, TensorFlow / Keras |
 | [**Data-Analytics-Assignment-2**](https://github.com/jprasad888/Data-Analytics-Assignment-2) | Data analytics assignment | Jupyter, pandas |
 
 ---
